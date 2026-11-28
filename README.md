@@ -10,5 +10,5 @@
 
 ## Archivos
 
-- Posicionamiento del cursor y cambio de colores en consola: `Practica01_Posicion_y_Color/practica01_posicion_color.asm`
-- Programación híbrida entre C y ensamblador: `Practica02_Programacion_Hibrida/Sumar.asm` y `Practica02_Programacion_Hibrida/main.c`
+- Posicionamiento del cursor y cambio de colores en consola: [`Practica01_Posicion_y_Color/practica01_posicion_color.asm`](Practica01_Posicion_y_Color/practica01_posicion_color.asm)
+- Programación híbrida entre C y ensamblador: [`Practica02_Programacion_Hibrida/Sumar.asm`](Practica02_Programacion_Hibrida/Sumar.asm) y [`Practica02_Programacion_Hibrida/main.c`](Practica02_Programacion_Hibrida/main.c)
